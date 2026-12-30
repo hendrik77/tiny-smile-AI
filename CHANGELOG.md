@@ -5,6 +5,11 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Project paused - 2026-12-31
+
+Tinycast 0.23.0 removed support for Raycast extensions. 1.3.0 is the last version of this
+extension and runs in Tinycast 0.22.0 or earlier. See the README and `PLAN.md`.
+
 ## [1.3.0] - 2026-11-11
 
 ### Added
