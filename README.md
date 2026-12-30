@@ -1,5 +1,14 @@
 # Tiny Smile AI
 
+> [!WARNING]
+> **This project is paused.** Tinycast removed support for Raycast extensions in version 0.23.0,
+> so this extension only runs in **Tinycast 0.22.0 or earlier**. Tinycast is replacing them with
+> native extensions written in Swift, distributed through its own store. That system is still in
+> progress, its SDK is not public yet, and it offers extensions no access to Tinycast's AI. A port
+> will be considered once those pieces exist. See
+> [Tinycast's note on Raycast extensions](https://tinycast.dev/docs/extensions) and
+> [PLAN.md](PLAN.md#project-status-paused).
+
 AI emoji search for [Tinycast](https://tinycast.dev). Describe a feeling, situation or thing
 ("finally friday", "sorry for your loss", "deploy went fine", "pizza party in the rain") and pick
 from emojis that fit, suggested by **the AI model you already set up in Tinycast**. It works like

@@ -1,7 +1,34 @@
 # Tiny Smile AI — plan
 
-Status: **1.3.0 ready** (1.2.0 released on `main`). Open work is listed under "Open work"; everything above it
-describes what exists.
+Status: **paused** since 2026-12-31. 1.3.0 is the last version; it runs in Tinycast 0.22.0 or
+earlier. Everything below describes the extension as it was built for Tinycast's Raycast runtime.
+
+## Project status: paused
+
+Tinycast 0.23.0 removed its Raycast extension runtime ("Replace the JavaScript extension runtime
+with the native extension host"), so this extension can no longer be installed or run there.
+Findings from Tinycast's source and website on 2026-12-31:
+
+- **Replacement:** native extensions in Swift, packed as `.tcext` bundles that talk to Tinycast
+  over a protocol (v1.0.0). Nothing of this TypeScript code runs there; the data files
+  (`src/data`), the prompt and the designs can be reused.
+- **Not available to users yet:** the roadmap lists native extensions, the store and the SDK
+  (TinycastKit) as in progress. Release builds cannot run native extensions; only a self-built
+  debug build (Tinycast Dev) can, from a developer folder.
+- **Distribution:** release builds will only run extensions from Tinycast's store, signed with
+  Tinycast's Developer ID team. There is no "Install from GitHub". The official SDK repository is
+  not public.
+- **Capabilities relevant here:** grids with visible section titles, search events, selected
+  text, paste and toasts exist. Grid tiles show images or symbols, not text, so emojis would have
+  to be rendered as images. There is **no AI call** for extensions, and a store extension that
+  reads Tinycast's private settings and Keychain items is unlikely to be accepted.
+- **Bundle id:** Tinycast is now `com.abueammar.tinycast` (was `com.tinycast.app`). The Tinycast
+  Channel preference still uses the old ids.
+
+To resume, these need to exist: a public SDK and submission path, native extensions in release
+builds, and an AI call for extensions (or AI search in Tinycast's own emoji picker). Until then
+the options are staying on Tinycast 0.22.0 or running the extension in Raycast, where it has
+never been tested.
 
 ## Goal (the finished result)
 
